@@ -1,0 +1,25 @@
+Check list for new release tagging:
+
+1. Create release branch
+1. Copy WIP sheet to new WIP
+1. Sanitize sheet to be tagged
+1. Rename sheet to version with focus indication
+1. Add sheet to release branch
+   1. Export sheet to human readable and add to branch
+   1. Export AppScript files and add to branch
+   1. Review branch and fix up any sheet errors
+   1. Repeat until no changes
+   1. Export xlsx version of the sheet
+   1. Rename xlsx to `VMW_to_AVGO_ESPP_and_RSU.xlsx`
+1. Update README [release status section](https://github.com/hickeng/financial?tab=readme-ov-file#release-status) with the new release
+1. Update [Install](https://github.com/hickeng/financial/blob/main/install.md#install) with any changes
+1. Merge the branch
+1. Create a [new release](https://github.com/hickeng/financial/releases/new)
+   1. Add link to the specific shared sheet version in the Release description
+   1. Rename xlsx version to `VMW_to_AVGO_ESPP_and_RSU-v0.0.0-github.xlsx` adjusting version appropriately
+   1. Add xlsx as Asset to the release
+   1. Ensure fixed issues and PRs are associated with the release (track down specifics as to what this needs)
+   1. Check the `pre-release` box
+   1. Release
+1. Update [redirection](https://app.bitly.com/Bo35cbjCIDZ/links/bit.ly/3uNkWmx/details) to new release shared sheet.
+1. Update old shared sheets with link to latest and date of change.
