@@ -21,5 +21,6 @@ Check list for new release tagging:
    1. Ensure fixed issues and PRs are associated with the release (track down specifics as to what this needs)
    1. Check the `pre-release` box
    1. Release
+   1. Update `latest` tag
 1. Update [redirection](https://app.bitly.com/Bo35cbjCIDZ/links/bit.ly/3uNkWmx/details) to new release shared sheet.
 1. Update old shared sheets with link to latest and date of change.
