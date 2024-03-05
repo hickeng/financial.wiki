@@ -1,9 +1,10 @@
 Check list for new release tagging:
 
 1. Create release branch
-1. Copy WIP sheet to new WIP
-1. Sanitize sheet to be tagged
-1. Rename sheet to version with focus indication
+1. Copy current sheet to new WIP
+1. Sanitize current sheet to be tagged
+1. Rename current sheet to version with focus indication
+1. Add to-be release number and link to cell in Summary
 1. Add sheet to release branch
    1. Export sheet to human readable and add to branch
    1. Export AppScript files and add to branch
