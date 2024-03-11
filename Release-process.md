@@ -13,6 +13,7 @@ Check list for new release tagging:
    1. Export xlsx version of the sheet
    1. Rename xlsx to `VMW_to_AVGO_ESPP_and_RSU.xlsx`
 1. Update README [release status section](https://github.com/hickeng/financial?tab=readme-ov-file#release-status) with the new release
+   1. This has an embedded link to the shared sheet in the Getting Started step 3
 1. Update [Install](https://github.com/hickeng/financial/blob/main/install.md#install) with any changes
 1. Merge the branch
 1. Create a [new release](https://github.com/hickeng/financial/releases/new)
