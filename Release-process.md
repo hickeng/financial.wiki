@@ -26,3 +26,4 @@ Check list for new release tagging:
    1. Update `latest` tag
 1. Update [redirection](https://app.bitly.com/Bo35cbjCIDZ/links/bit.ly/3uNkWmx/details) to new release shared sheet.
 1. Update old shared sheets with link to latest and date of change.
+1. Create branch for next release if not already present and switch to it
